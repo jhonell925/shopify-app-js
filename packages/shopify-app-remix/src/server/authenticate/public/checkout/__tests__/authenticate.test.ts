@@ -13,7 +13,7 @@ describe('JWT validation', () => {
     const {token, payload} = getJwt();
 
     // WHEN
-    const {sessionToken} = await shopify.authenticate.public(
+    const {sessionToken} = await shopify.authenticate.public.checkout(
       new Request(APP_URL, {
         headers: {
           Authorization: `Bearer ${token}`,
@@ -31,7 +31,7 @@ describe('JWT validation', () => {
     const {token} = getJwt();
 
     // WHEN
-    const {cors} = await shopify.authenticate.public(
+    const {cors} = await shopify.authenticate.public.checkout(
       new Request('https://some-other.origin', {
         headers: {
           Origin: 'https://some-other.origin',
@@ -55,7 +55,7 @@ describe('JWT validation', () => {
 
     // WHEN
     const response = await getThrownResponse(
-      shopify.authenticate.public,
+      async (request) => shopify.authenticate.public.checkout(request),
       new Request(APP_URL, {
         method: 'OPTIONS',
         headers: {Authorization: `Bearer ${token}`},
@@ -81,7 +81,9 @@ describe('JWT validation', () => {
     // WHEN
     const response = await getThrownResponse(
       async (request) =>
-        shopify.authenticate.public(request, {corsHeaders: ['X-Extra-Header']}),
+        shopify.authenticate.public.checkout(request, {
+          corsHeaders: ['X-Extra-Header'],
+        }),
       request,
     );
 
@@ -98,7 +100,7 @@ describe('JWT validation', () => {
 
     // WHEN
     const response = await getThrownResponse(
-      shopify.authenticate.public,
+      async (request) => shopify.authenticate.public.checkout(request),
       new Request(APP_URL),
     );
 
@@ -112,7 +114,7 @@ describe('JWT validation', () => {
 
     // WHEN
     const response = await getThrownResponse(
-      shopify.authenticate.public,
+      async (request) => shopify.authenticate.public.checkout(request),
       new Request(APP_URL, {
         headers: {Authorization: `Bearer this_is_not_a_valid_token`},
       }),
@@ -128,7 +130,7 @@ describe('JWT validation', () => {
 
     // WHEN
     const response = await getThrownResponse(
-      shopify.authenticate.public,
+      async (request) => shopify.authenticate.public.checkout(request),
       new Request(APP_URL, {
         headers: {'User-Agent': 'Googlebot'},
       }),
