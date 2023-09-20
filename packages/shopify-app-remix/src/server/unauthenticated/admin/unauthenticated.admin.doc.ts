@@ -14,7 +14,7 @@ const data: ReferenceEntityTemplateSchema = {
     {
       title: 'unauthenticated.admin',
       description: 'Creates an unauthenticated Admin context.',
-      type: 'UnauthenticatedAdmin',
+      type: 'GetUnauthenticatedAdminContext',
     },
   ],
   jsDocTypeExamples: ['UnauthenticatedAdminContext', 'AdminApiContext'],
