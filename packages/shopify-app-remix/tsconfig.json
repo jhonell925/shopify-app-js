@@ -1,17 +1,12 @@
 {
-  "extends": "../../config/ts/tsconfig.base.json",
+  "extends": "../../tsconfig.base.json",
   "compilerOptions": {
     "baseUrl": ".",
     "outDir": "./dist/ts",
-    "rootDir": "src",
-    "jsx": "react-jsx"
+    "rootDir": "src"
   },
   "include": ["src/**/*.ts", "src/**/*.tsx"],
   "exclude": [
-    "**/*.test.ts",
-    "**/*.test.tsx",
-    "**/test/*",
-    "**/__tests__/*",
     "**/*.example.ts",
     "**/*.example.*.ts",
     "**/*.example.tsx",
