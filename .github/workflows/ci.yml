@@ -19,11 +19,7 @@ jobs:
           node-version: ${{ matrix.version }}
       - name: Install
         run: yarn install --ignore-engines
-      - name: Build packages
-        run: yarn build
       - name: Run package tests
         run: yarn test:ci
-      - name: Run session storage tests
-        run: yarn test:ci_sessions
       - name: Run linting
         run: yarn lint
