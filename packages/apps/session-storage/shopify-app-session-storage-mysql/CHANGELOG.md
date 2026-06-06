@@ -1,5 +1,11 @@
 # @shopify/shopify-app-session-storage-mysql
 
+## 6.0.1
+
+### Patch Changes
+
+- 7cd54df: Updated `mysql2` dependencies
+
 ## 6.0.0
 
 ### Major Changes

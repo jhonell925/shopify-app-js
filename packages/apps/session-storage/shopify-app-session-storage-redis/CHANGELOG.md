@@ -1,5 +1,11 @@
 # @shopify/shopify-app-session-storage-redis
 
+## 6.0.1
+
+### Patch Changes
+
+- 2f18c64: Updated `redis` dependencies
+
 ## 6.0.0
 
 ### Patch Changes

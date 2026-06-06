@@ -1,5 +1,18 @@
 # Changelog
 
+## 7.0.1
+
+### Patch Changes
+
+- 37250f2: Updated webhook documentation to steer developers toward app-specific subscriptions and clearly label shop-specific APIs.
+- Updated dependencies [0b7e73c]
+- Updated dependencies [d55183c]
+- Updated dependencies [dc3de37]
+- Updated dependencies [1ed2452]
+  - @shopify/shopify-api@13.1.0
+  - @shopify/shopify-app-session-storage@5.0.1
+  - @shopify/shopify-app-session-storage-memory@6.0.1
+
 ## 7.0.0
 
 ### Major Changes

@@ -1,5 +1,12 @@
 # @shopify/shopify-app-session-storage-postgresql
 
+## 6.0.1
+
+### Patch Changes
+
+- 3f95e78: Updated `pg`, ` @types/pg` dependencies
+- bb58dca: Updated `pg-connection-string` dependencies
+
 ## 6.0.0
 
 ### Major Changes

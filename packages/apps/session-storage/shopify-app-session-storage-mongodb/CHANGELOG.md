@@ -1,5 +1,12 @@
 # @shopify/shopify-app-session-storage-mongodb
 
+## 6.0.1
+
+### Patch Changes
+
+- 3d50fec: Updated `mongodb` dependencies
+- 940a7d1: Updated `mongodb` dependencies
+
 ## 6.0.0
 
 ### Major Changes

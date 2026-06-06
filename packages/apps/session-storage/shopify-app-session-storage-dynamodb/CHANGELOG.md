@@ -1,5 +1,12 @@
 # @shopify/shopify-app-session-storage-dynamodb
 
+## 6.0.1
+
+### Patch Changes
+
+- a7f42d9: Updated `@aws-sdk/client-dynamodb`, ` @aws-sdk/util-dynamodb` dependencies
+- 2072cf8: Updated `@aws-sdk/client-dynamodb` dependencies
+
 ## 6.0.0
 
 ### Patch Changes

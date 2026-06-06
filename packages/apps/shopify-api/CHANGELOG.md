@@ -1,5 +1,21 @@
 # Changelog
 
+## 13.1.0
+
+### Minor Changes
+
+- 0b7e73c: Add REST resources for API version 2026-04
+- dc3de37: Add `webhookId` (`shopify-webhook-id`) as a required field on Events webhooks. This is the true idempotency key for webhook deliveries. Previously, only `eventId` was extracted for Events webhooks and was used as a fallback for `webhookId` in downstream packages. This is no longer true. Both fields now coexist and represent distinct values.
+
+### Patch Changes
+
+- d55183c: Updated `@graphql-codegen/introspection`, ` @graphql-codegen/typescript`, ` isbot` dependencies
+- 1ed2452: Fix TypeScript type errors for consumers using ES2024+ lib targets
+
+  Widen `ArrayBuffer` parameter types to `ArrayBuffer | Uint8Array` in crypto
+  utilities and safe-compare, fixing TS2345 errors introduced by TypeScript 5.7's
+  generic `Uint8Array<ArrayBuffer>` type.
+
 ## 13.0.0
 
 ### Major Changes

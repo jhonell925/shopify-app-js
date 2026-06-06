@@ -1,5 +1,21 @@
 # Changelog
 
+## 2.0.1
+
+### Patch Changes
+
+- d55183c: Updated `@graphql-codegen/introspection`, ` @graphql-codegen/typescript`, ` isbot` dependencies
+- 8477c7b: Updated `@graphql-codegen/cli` dependencies
+- 7ee7a13: Updated `graphql` dependencies
+- aef82ec: Fix custom GraphQL scalars generating as `any` in codegen output
+
+  Shopify API custom scalars (e.g. `DateTime`, `Money`, `URL`, `HTML`) now
+  correctly generate as `string` in codegen output instead of `any`. The `JSON`
+  scalar generates as `unknown`. This applies automatically to all current and
+  future Shopify API scalars without requiring manual configuration.
+
+  Fixes https://github.com/Shopify/shopify-app-js/issues/1154
+
 ## 2.0.0
 
 ### Major Changes

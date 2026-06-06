@@ -1,5 +1,22 @@
 # @shopify/shopify-app-remix
 
+## 4.2.1
+
+### Patch Changes
+
+- e5df744: Add @publicDocs JSDoc tags to top-level types and upgrade @shopify/generate-docs to v1.1.0 to enable v2 documentation pipeline.
+- d55183c: Updated `@graphql-codegen/introspection`, ` @graphql-codegen/typescript`, ` isbot` dependencies
+- dc3de37: Add `webhookId` (`shopify-webhook-id`) as a required field on Events webhooks. This is the true idempotency key for webhook deliveries. Previously, only `eventId` was extracted for Events webhooks and was used as a fallback for `webhookId` in downstream packages. This is no longer true. Both fields now coexist and represent distinct values.
+- c69bfa3: `AppProxyForm` and `AppProxyLink` now use `forwardRef`, allowing consumers to
+  attach a ref to the underlying DOM element (e.g. `form.current.submit()`).
+- 3a7e35b: Fixed an issue where `authenticate.admin(request).redirect(...)` could propagate embedded request parameters (including the session token) to a cross-origin destination when given a protocol-relative or backslash-prefixed URL. The same-origin check now uses the resolved URL's origin rather than a lexical prefix match, so only genuine same-origin redirects inherit request parameters.
+- Updated dependencies [0b7e73c]
+- Updated dependencies [d55183c]
+- Updated dependencies [dc3de37]
+- Updated dependencies [1ed2452]
+  - @shopify/shopify-api@13.1.0
+  - @shopify/shopify-app-session-storage@5.0.1
+
 ## 4.2.0
 
 ### Minor Changes

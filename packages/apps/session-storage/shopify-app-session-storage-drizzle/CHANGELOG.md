@@ -1,5 +1,13 @@
 # @shopify/shopify-app-session-storage-drizzle
 
+## 4.0.1
+
+### Patch Changes
+
+- 3f95e78: Updated `pg`, ` @types/pg` dependencies
+- 7cd54df: Updated `mysql2` dependencies
+- 9061d15: Widen `drizzle-orm` peer dependency to include `^0.45.0`, fixing `ERESOLVE` errors for users on drizzle-orm 0.45.x
+
 ## 4.0.0
 
 ### Major Changes
